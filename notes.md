@@ -90,7 +90,6 @@ In this code, our `setTimeout()` callback functions have their own `setTimeout()
 
 Promise we developed to solve some of the problems of callback hell.
 
-[!NOTE]
-Hello im checking
+> Hello im checking Promise we developed to solve some of the problems of callback hell.
 
 asdasd
